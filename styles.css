@@ -450,6 +450,44 @@ Secondary Colors:
     color: var(--accent);
   }
 
+  /* FOOTER */
+  .charity-footer {
+    width: 100%;
+    max-width: 900px;
+    margin: 20px auto 0;
+    padding: 18px 16px 26px;
+    border-top: 1px solid var(--wall-border);
+    text-align: center;
+  }
+
+  .charity-footer-text {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 10px;
+  }
+
+  .charity-footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .charity-footer-links a {
+    color: var(--accent);
+    font-family: 'DM Mono', monospace;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .charity-footer-links a:hover {
+    text-decoration: underline;
+  }
+
   /* COLLECT FLASH */
   @keyframes flashPulse {
     0% { box-shadow: 0 0 0 rgba(232,255,71,0); }
