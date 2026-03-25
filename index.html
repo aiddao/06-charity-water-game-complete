@@ -40,10 +40,10 @@
           <div>
             <div style="font-size:11px;font-family:'DM Mono',monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;text-align:center;margin-bottom:8px;">Game duration</div>
             <div class="time-picker">
-              <button class="time-btn" data-secs="30">30s</button>
-              <button class="time-btn active" data-secs="60">1 min</button>
-              <button class="time-btn" data-secs="120">2 min</button>
-              <button class="time-btn" data-secs="300">5 min</button>
+              <button class="time-btn" data-secs="300"><span id="easyBtn">Easy </span>5 min</button>
+              <button class="time-btn" data-secs="120"><span id="medBtn">Medium </span>2 min</button>
+              <button class="time-btn active" data-secs="60"><span id="hardBtn">Hard </span>1 min</button>
+              <button class="time-btn" data-secs="30"><span id="expertBtn">Expert </span>30s</button>
             </div>
           </div>
           <button class="play-btn" id="playBtn">PLAY</button>

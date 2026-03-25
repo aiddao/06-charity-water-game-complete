@@ -286,7 +286,7 @@ Secondary Colors:
   .time-btn {
     padding: 8px 16px;
     background: var(--surface2);
-    border: 1px solid var(--wall-border);
+    border: 2px solid var(--wall-border);
     border-radius: 8px;
     color: var(--muted);
     font-family: 'DM Mono', monospace;
@@ -295,14 +295,32 @@ Secondary Colors:
     transition: all 0.15s;
   }
 
+  #easyBtn { 
+    color: #007a04;
+    font-weight: bold; 
+  }
+  #medBtn { 
+    color: #d46c0b;
+    font-weight: bold;
+   }
+  #hardBtn { 
+    color: #F5402C;
+    font-weight: bold;
+  }
+  #expertBtn { 
+    color: #470000; 
+    font-weight: bold;
+  }  
+
   .time-btn:hover { border-color: var(--accent); color: var(--accent); }
   .time-btn.active { background: var(--button); color: #0a0a0f; border-color: var(--accent); font-weight: 700; }
+  .time-btn.active span { color: #0a0a0f !important; }
 
   .play-btn {
     padding: 14px 48px;
     background: var(--button);
     color: #0a0a0f;
-    border: none;
+    border: 2px solid var(--wall-border);
     border-radius: 10px;
     font-family: 'Syne', sans-serif;
     font-size: 18px;
